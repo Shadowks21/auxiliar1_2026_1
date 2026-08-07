@@ -2,6 +2,6 @@
 <project version="4">
   <component name="ScalaCompilerConfiguration">
     <option name="separateProdTestSources" value="true" />
-    <profile name="sbt 1" modules="Auxiliar_1-2025-1,Auxiliar_1-2025-1.main,Auxiliar_1-2025-1.test,memes,memes.main,memes.test" />
+    <profile name="sbt 1" modules="Auxiliar_1-2025-1,Auxiliar_1-2025-1.main,Auxiliar_1-2025-1.test,Auxiliar_1-2026-1,Auxiliar_1-2026-1.main,Auxiliar_1-2026-1.test,memes,memes.main,memes.test" />
   </component>
 </project>
